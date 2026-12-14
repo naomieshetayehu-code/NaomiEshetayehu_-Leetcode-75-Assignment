@@ -19,6 +19,7 @@
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0605-can-place-flowers) |
 | [1207-unique-number-of-occurrences](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1207-unique-number-of-occurrences) |
@@ -34,4 +35,8 @@
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0392-is-subsequence) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
