@@ -21,6 +21,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0605-can-place-flowers) |
 | [1207-unique-number-of-occurrences](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1207-unique-number-of-occurrences) |
 ## Hash Table
@@ -30,6 +31,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0605-can-place-flowers) |
 ## Dynamic Programming
 |  |
@@ -39,4 +41,8 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0238-product-of-array-except-self) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
