@@ -5,10 +5,12 @@
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0392-is-subsequence) |
 | 01-Array/Strings](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1768-merge-strings-alternately) |
 ## Array
 |  |
@@ -24,4 +26,8 @@
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0605-can-place-flowers) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
