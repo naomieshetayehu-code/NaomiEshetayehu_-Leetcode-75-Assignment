@@ -10,6 +10,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0443-string-compression) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1679-max-number-of-k-sum-pairs) |
 | 01-Array/Strings](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
@@ -28,10 +29,12 @@
 | [0334-increasing-triplet-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0605-can-place-flowers) |
 | [1207-unique-number-of-occurrences](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1207-unique-number-of-occurrences) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Hash Table
 |  |
 | ------- |
 | [1207-unique-number-of-occurrences](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1207-unique-number-of-occurrences) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Greedy
 |  |
 | ------- |
@@ -50,4 +53,8 @@
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/0334-increasing-triplet-subsequence) |
+## Sorting
+|  |
+| ------- |
+| [1679-max-number-of-k-sum-pairs](https://github.com/naomieshetayehu-code/NaomiEshetayehu_-Leetcode-75-Assignment/tree/master/1679-max-number-of-k-sum-pairs) |
 <!---LeetCode Topics End-->
